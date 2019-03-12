@@ -3,4 +3,17 @@
 * Yasin Gökçe ŞAHİN
 * Eyüp Can TURGUT
 ## Team Name
-* BeeBuddies
+BeeBuddies
+## Vision Statement:
+
+The purpose of our project is to facilitate the process of selecting food for housewives and singles at home. Imagine a system that tells you what you can do according to the materials in your closet; For example, if you have eggplant, pepper, onion, garlic, tomato and tomato paste, your fridge will offer you to cook şakşuka. The user chooses what kind of meal to prepare and the program presents recipes according to the ingredients in the fridge.
+
+We claim that users will be satisfied with their food recommendations and the choices they make.
+
+
+## Domain Analysis:
+
+Our app will relate to users who are willing to make cooking at home and cannot decide what they want to cook. User types can be housewives, single men and ladies.
+Within the application, there will be made dishes, scores and challenges. A chef will see their meals, each cook's scores, and challenges sent to cooks.
+Our application is designed to automatically detect ingredients and recipes and to see how close the user is cooking to the standard. The user will have an idea about how well the food is served by comparing the food prepared by the professioneller with his / her own food.
+
