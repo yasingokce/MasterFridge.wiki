@@ -17,3 +17,14 @@ Our app will relate to users who are willing to make cooking at home and cannot 
 Within the application, there will be made dishes, scores and challenges. A chef will see their meals, each cook's scores, and challenges sent to cooks.
 Our application is designed to automatically detect ingredients and recipes and to see how close the user is cooking to the standard. The user will have an idea about how well the food is served by comparing the food prepared by the professioneller with his / her own food.
 
+## Key Use Case:
+### To get a recipe
+* User logs in
+* Meal selected
+* Food options are displayed
+### For the registration
+* User logs in
+* Add nutrient
+* View food categories
+## Architecture:
+We propose an desktop app. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library  processing in Delphi. Additionally, we predict we will utilize, as it is more powerful than Microsoft SQL provided Database.
