@@ -17,7 +17,7 @@ Our app will relate to users who are willing to make cooking at home and cannot 
 Within the application, there will be made dishes, scores and challenges. A chef will see their meals, each cook's scores, and challenges sent to cooks.
 Our application is designed to automatically detect ingredients and recipes and to see how close the user is cooking to the standard. The user will have an idea about how well the food is served by comparing the food prepared by the professioneller with his / her own food.
 
-## UML Use Case Diagram
+## UML Use Case Diagram:
 ![Master Fridge UML Use Case Diagram](https://user-images.githubusercontent.com/48491124/54386083-430f3c00-46a9-11e9-85e6-d454c5b5169e.jpeg)
 
 ## Key Use Case:
@@ -29,5 +29,9 @@ Our application is designed to automatically detect ingredients and recipes and 
 * User logs in
 * Add nutrient
 * View food categories
+
+## UI Sketch:
+![ui_sketch](https://user-images.githubusercontent.com/48491124/54386248-95e8f380-46a9-11e9-9108-f808e4068f4a.png)
+
 ## Architecture:
 We propose an desktop app. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library  processing in Delphi. Additionally, we predict we will utilize, as it is more powerful than Microsoft SQL provided Database.
