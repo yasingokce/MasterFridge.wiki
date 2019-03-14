@@ -18,7 +18,7 @@ Within the application, there will be made dishes, scores and challenges. A chef
 Our application is designed to automatically detect ingredients and recipes and to see how close the user is cooking to the standard. The user will have an idea about how well the food is served by comparing the food prepared by the professioneller with his / her own food.
 
 ## UML Use Case Diagram
-![uml](https://i.hizliresim.com/DY1dqo.jpg)
+![Master Fridge UML Use Case Diagram](https://user-images.githubusercontent.com/48491124/54386083-430f3c00-46a9-11e9-85e6-d454c5b5169e.jpeg)
 
 ## Key Use Case:
 ### To get a recipe
