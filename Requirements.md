@@ -17,9 +17,8 @@ Our app will relate to users who are willing to make cooking at home and cannot 
 Within the application, there will be made dishes, scores and challenges. A chef will see their meals, each cook's scores, and challenges sent to cooks.
 Our application is designed to automatically detect ingredients and recipes and to see how close the user is cooking to the standard. The user will have an idea about how well the food is served by comparing the food prepared by the professioneller with his / her own food.
 
-##UML Use Case Diagram
-![](https://www.flickr.com/photos/147470617@N04/40414515753/in/dateposted-public/)
-
+## UML Use Case Diagram
+![text](https://www.flickr.com/photos/147470617@N04/40414515753/in/dateposted-public/)
 ## Key Use Case:
 ### To get a recipe
 * User logs in
