@@ -58,4 +58,4 @@ Our application is designed to automatically detect ingredients and recipes and 
 <a name="architecture"/>
 
 ## Architecture:
-We propose an desktop app. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library  processing in Delphi. Additionally, we predict to use Microsoft SQL Database.
+We propose desktop and Android/iOS app. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library  processing in Delphi. Additionally, we predict to use Microsoft SQL Database.
