@@ -7,7 +7,7 @@
 ## Video
 [![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/AqB8-jijGww/hqdefault.jpg)](https://www.youtube.com/watch?v=AqB8-jijGww)
 ## Initial Code
-> `unit breakfast;
+> unit breakfast;
 
 > interface
 
@@ -57,4 +57,4 @@
 >   SharedActivity.startActivity(Intent);
 > end;
 
-> end.`
+> end.
