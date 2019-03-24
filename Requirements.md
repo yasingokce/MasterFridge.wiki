@@ -2,6 +2,16 @@
 ## Members
 * Yasin Gökçe ŞAHİN
 * Eyüp Can TURGUT
+
+## Table of Contents:
+* Team Name
+* Vision Statement
+* Domain Analysis
+* UML Use Case Diagram
+* Key Use Case
+* UI Sketch
+* Architecture
+
 ## Team Name
 BeeBuddies
 ## Vision Statement:
