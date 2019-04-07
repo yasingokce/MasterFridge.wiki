@@ -39,3 +39,11 @@ Important terms and concepts are listed here.
 # Proposed system
 ### Overview
 This section provides a functional overview of the system. This will again be properly be divided into two parts.
+### Functional Requirements
+* This application can work on Android, IOS and PC.
+* Every user can input their own foods on their fridges.
+* When the application is installed, users can create their own accounts.
+* Users shall be able to display recipes without registering.
+* Users who are enrolled can choose any categories between breakfast, lunch and dinner.
+### Non Functional Requirements
+**Usability**
