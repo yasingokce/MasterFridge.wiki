@@ -24,7 +24,15 @@ Our application is designed to automatically detect ingredients and recipes and 
 ![UI Sketch](https://user-images.githubusercontent.com/48491124/54883207-7b1a3a00-4e74-11e9-8828-7cd41482462a.jpeg)
 ## UI Sketch:
 ![ui_sketch](https://user-images.githubusercontent.com/48491124/54386248-95e8f380-46a9-11e9-9108-f808e4068f4a.png)
-
+## Key Use Case:
+### To get a recipe
+* User logs in
+* Meal selected
+* Food options are displayed
+### For the registration
+* User logs in
+* Add nutrient
+* View food categories
 ##  First Trial on Android
 ![IMG-20190324-WA0002](https://user-images.githubusercontent.com/48491124/54885226-f25ac880-4e8a-11e9-9f01-214a97e87c30.jpg)
 ## Video
