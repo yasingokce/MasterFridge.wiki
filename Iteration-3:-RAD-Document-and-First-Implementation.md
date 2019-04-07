@@ -38,3 +38,4 @@ Important terms and concepts are listed here.
  We will put the complete version of it to Google Play/App Store as soon as our project is finished.
 # Proposed system
 ### Overview
+This section provides a functional overview of the system. This will again be properly be divided into two parts.
