@@ -22,3 +22,29 @@ Important terms and concepts are listed here.
 
 **Main Page**
 * Shows Log In and Sign Up. Just for displaying recipes, it includes Guest.
+
+
+
+
+
+
+
+
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Mobile_Tutorial:_Creating_an_Application_for_Mobile_Platforms_(iOS_and_Android)
+
+
+
+http://docwiki.embarcadero.com/RADStudio/Rio/en/Creating_an_Android_App
+
+
+
+https://www.embarcadero.com/starthere/xe7/mobdevsetup/android/en/running_your_android_application_on_an_android_device.html
+
+
+https://www.embarcadero.com/products/delphi
+
+
+https://www.mysql.com/
+
+
+http://docwiki.embarcadero.com/RADStudio/Tokyo/en/Mobile_Tutorial:_Connecting_to_an_Enterprise_Database_from_a_Mobile_Client_(iOS_and_Android)
