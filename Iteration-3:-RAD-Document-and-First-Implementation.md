@@ -56,12 +56,15 @@ This section provides a functional overview of the system. This will again be pr
 * To check if the program is running on PC, Android and IOS devices, we will test it with various users and programmers.
 
 **Performance**
-
+* Recipes supposed to be fit in their own repasts and the match ought to be reasonable.
+* Registered users' fridges' contents would be saved on database and they also would be editable.
 
 **Supportability**
-
+* The application must not be platform dependent, i.e., it should be able to run on any platform supporting DELPHI.
 
 **Implementation**
+* Project will be implemented in DELPHI.
+* All project graphical user interfaces will be created using a DELPHI Embarcadero editor.
 
 
 **Interface**
