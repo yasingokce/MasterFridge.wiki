@@ -47,9 +47,11 @@ This section provides a functional overview of the system. This will again be pr
 * Users who are enrolled can choose any categories between breakfast, lunch and dinner.
 ### Non Functional Requirements
 **Usability**
-
+* Every user should be able to have different ID.
+* Users can make a choice between different repasts and different recipes.
+* System has to show the video to the user if the recipe has a video.
 **Reliability**
-
+* Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
 **Performance**
 
 **Supportability**
