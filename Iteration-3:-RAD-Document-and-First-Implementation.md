@@ -34,3 +34,7 @@ Important terms and concepts are listed here.
 * This is the fridge application that helps people to cook with their fridge contents.
 * It makes people to answer "What will I cook today?" question easier.
 * It makes people to discover different tastes without too much effort.
+# Current System
+ We will put the complete version of it to Google Play/App Store as soon as our project is finished.
+# Proposed system
+### Overview
