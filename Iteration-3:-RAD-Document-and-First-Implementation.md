@@ -53,14 +53,20 @@ This section provides a functional overview of the system. This will again be pr
 
 **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
+
 **Performance**
+
 
 **Supportability**
 
+
 **Implementation**
+
 
 **Interface**
 
+
 **Packaging**
+
 
 **Legal**
