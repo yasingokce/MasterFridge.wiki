@@ -13,9 +13,12 @@ Important terms and concepts are listed here.
 
 **Sign Up**
 * User registers a system. In the meantime, two step verification is used.
+
 **Log In**
 * User logs in to the application.
+
 **Guest**
 * User can only searches and displays recipes.
+
 **Main Page**
 * Shows Log In and Sign Up. Just for displaying recipes, it includes Guest.
