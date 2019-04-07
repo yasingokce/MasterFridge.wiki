@@ -30,4 +30,7 @@ Important terms and concepts are listed here.
 * https://www.embarcadero.com/products/delphi
 * https://www.mysql.com/
 * http://docwiki.embarcadero.com/RADStudio/Tokyo/en/Mobile_Tutorial:_Connecting_to_an_Enterprise_Database_from_a_Mobile_Client_(iOS_and_Android)
-** asdf
+### Overview
+* This is the fridge application that helps people to cook with their fridge contents.
+* It makes people to answer "What will I cook today?" question easier.
+* It makes people to discover different tastes without too much effort.
