@@ -53,6 +53,7 @@ This section provides a functional overview of the system. This will again be pr
 
 **Reliability**
 * Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
+* To check if the program is running on PC, Android and IOS devices, we will test it with various users and programmers.
 
 **Performance**
 
