@@ -47,3 +47,17 @@ This section provides a functional overview of the system. This will again be pr
 * Users who are enrolled can choose any categories between breakfast, lunch and dinner.
 ### Non Functional Requirements
 **Usability**
+
+**Reliability**
+
+**Performance**
+
+**Supportability**
+
+**Implementation**
+
+**Interface**
+
+**Packaging**
+
+**Legal**
