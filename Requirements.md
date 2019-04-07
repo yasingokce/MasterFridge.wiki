@@ -38,7 +38,7 @@ Our application is designed to automatically detect ingredients and recipes and 
 ## UML Use Case Diagram:
 ![Master Fridge UML Use Case Diagram](https://user-images.githubusercontent.com/48491124/54386083-430f3c00-46a9-11e9-85e6-d454c5b5169e.jpeg)
 
-<a name="visionstatement"/>
+<a name="keyusecase"/>
 
 ## Key Use Case:
 ### To get a recipe
