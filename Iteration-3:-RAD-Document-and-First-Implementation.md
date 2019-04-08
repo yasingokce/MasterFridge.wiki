@@ -71,7 +71,10 @@ This section provides a functional overview of the system. This will again be pr
 
 
 **Packaging**
-
 * Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
 
 **Legal**
+
+The project will be active after taking the copyright and putting it in the market.
+
+* If two or more people are registered as joint proprietors and all of them are deceased, then the Application by legal personal representative (APR) form must be used. The applicant(s) must be the executor(s) or administrator(s) of the last deceased joint proprietor.
