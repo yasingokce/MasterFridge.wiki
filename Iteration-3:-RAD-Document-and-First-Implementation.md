@@ -91,4 +91,5 @@ The project will be active after taking the copyright and putting it in the mark
 
 **User interface-navigational paths and screen mock-ups**
 
+![Screenshot_2019-04-08-14-33-12](https://user-images.githubusercontent.com/48491124/55722145-17644500-5a0e-11e9-8058-02f4da156e6f.png)
 # Glossary
