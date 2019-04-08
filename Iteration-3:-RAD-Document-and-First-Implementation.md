@@ -92,11 +92,15 @@ The project will be active after taking the copyright and putting it in the mark
 
 ![use case 3](https://user-images.githubusercontent.com/48491124/55729265-7d58c880-5a1e-11e9-9921-c1ae296bd453.PNG)
 
+![Master Fridge UML Use Case Diagram](https://user-images.githubusercontent.com/48491124/54386083-430f3c00-46a9-11e9-85e6-d454c5b5169e.jpeg)
+
 **Object model**
 
 ![UseCase Diagram](https://user-images.githubusercontent.com/48491124/54882295-81ef7f80-4e69-11e9-9c2a-7c95c8336a08.jpeg)
 
 **Dynamic model**
+
+![UI Sketch](https://user-images.githubusercontent.com/48491124/54883207-7b1a3a00-4e74-11e9-8828-7cd41482462a.jpeg)
 
 **User interface-navigational paths and screen mock-ups**
 
