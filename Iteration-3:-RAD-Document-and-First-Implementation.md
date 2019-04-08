@@ -86,6 +86,12 @@ The project will be active after taking the copyright and putting it in the mark
 
 **Use case model**
 
+![use case 1](https://user-images.githubusercontent.com/48491124/55729162-497da300-5a1e-11e9-8791-62b2bd817555.PNG)
+
+![use case 2](https://user-images.githubusercontent.com/48491124/55729233-6f0aac80-5a1e-11e9-82fb-e9cabcd3fd93.PNG)
+
+![use case 3](https://user-images.githubusercontent.com/48491124/55729265-7d58c880-5a1e-11e9-9921-c1ae296bd453.PNG)
+
 **Object model**
 
 **Dynamic model**
