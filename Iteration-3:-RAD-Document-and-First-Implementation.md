@@ -84,6 +84,17 @@ The project will be active after taking the copyright and putting it in the mark
 
 **Scenarios**
 
+_To get a recipe_
+* User logs in
+* Meal selected
+* Food options are displayed
+
+_For the registration_
+
+* User logs in
+* Add nutrient
+* View food categories
+
 **Use case model**
 
 ![use case 1](https://user-images.githubusercontent.com/48491124/55729162-497da300-5a1e-11e9-8791-62b2bd817555.PNG)
