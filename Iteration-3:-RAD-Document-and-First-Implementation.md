@@ -71,6 +71,6 @@ This section provides a functional overview of the system. This will again be pr
 
 
 **Packaging**
-
+*Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
 
 **Legal**
