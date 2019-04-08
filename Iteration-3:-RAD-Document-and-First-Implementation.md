@@ -78,3 +78,17 @@ This section provides a functional overview of the system. This will again be pr
 The project will be active after taking the copyright and putting it in the market.
 
 * If two or more people are registered as joint proprietors and all of them are deceased, then the Application by legal personal representative (APR) form must be used. The applicant(s) must be the executor(s) or administrator(s) of the last deceased joint proprietor.
+
+### System models
+
+**Scenarios**
+
+**Use case model**
+
+**Object model**
+
+**Dynamic model**
+
+**User interface-navigational paths and screen mock-ups**
+
+# Glossary
