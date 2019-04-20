@@ -6,7 +6,7 @@ MasterFridge application by using different viewpoints.
 This document aims to describe the software system which is structured to meet the needs
 specified in Requirements document. This document will be the primary
 reference for the implementation phase.
-## Design goals(??)
+## Design goals
 * Encourage people who is not good at cooking to cook.
 * Make people to answer "What will I cook today?" question easier.
 * Make people to discover different tastes without too much effort.
