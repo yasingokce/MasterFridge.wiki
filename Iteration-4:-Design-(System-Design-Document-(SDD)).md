@@ -73,7 +73,7 @@ This section provides a functional overview of the system. This will again be pr
 
 **Interface**
 
-![interface](https://user-images.githubusercontent.com/48259029/55722534-3fa07380-5a0f-11e9-8e10-5da59c35909a.jpg)
+![yeni_interface](https://user-images.githubusercontent.com/48259029/58655418-b4fb3700-8322-11e9-9a8e-eac24a8fb3fd.png)
 
 **Packaging**
 * Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
