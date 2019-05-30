@@ -42,6 +42,47 @@ Our current software architecture is same with proposed software architecture.
 # Proposed software architecture
 We propose Android/iOS and desktop applications. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library processing in Delphi. Additionally, we predict to use Microsoft SQL Database.
 ## Overview
+This section provides a functional overview of the system. This will again be properly be divided into two parts.
+### Functional Requirements
+* This application can work on Android, IOS and PC.
+* Every user can input their own foods on their fridges.
+* When the application is installed, users can create their own accounts.
+* Users shall be able to display recipes without registering.
+* Users who are enrolled can choose any categories between breakfast, lunch and dinner.
+### Non Functional Requirements
+**Usability**
+* Every user should be able to have different ID.
+* Users can make a choice between different repasts and different recipes.
+* System has to show the video to the user if the recipe has a video.
+
+**Reliability**
+* Components of the project code will be tested alongside the implementation phase to ensure that they are functional.
+* To check if the program is running on PC, Android and IOS devices, we will test it with various users and programmers.
+
+**Performance**
+* Recipes supposed to be fit in their own repasts and the match ought to be reasonable.
+* Registered users' fridges' contents would be saved on database and they also would be editable.
+
+**Supportability**
+* The application must not be platform dependent, i.e., it should be able to run on any platform supporting DELPHI.
+
+**Implementation**
+* Project will be implemented in DELPHI.
+* All project graphical user interfaces will be created using a DELPHI Embarcadero editor.
+
+
+**Interface**
+
+![interface](https://user-images.githubusercontent.com/48259029/55722534-3fa07380-5a0f-11e9-8e10-5da59c35909a.jpg)
+
+**Packaging**
+* Application packaging is a process of binding the relevant files and components to build a customized application for a customer.
+
+**Legal**
+
+The project will be active after taking the copyright and putting it in the market.
+
+* If two or more people are registered as joint proprietors and all of them are deceased, then the Application by legal personal representative (APR) form must be used. The applicant(s) must be the executor(s) or administrator(s) of the last deceased joint proprietor.
 ## Subsystem decomposition
 ## Hardware/software mapping
 ## Persistent data management
