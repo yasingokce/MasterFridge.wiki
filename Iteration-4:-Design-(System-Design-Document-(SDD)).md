@@ -38,7 +38,7 @@ Important terms and concepts are listed here.
 * It makes people to answer "What will I cook today?" question easier.
 * It makes people to discover different tastes without too much effort.
 # Current software architecture
-Our current software architecture is same with proposed software architecture.
+We propose desktop applications. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library processing in Delphi. Additionally, we predict to use Microsoft SQL Database.
 # Proposed software architecture
 We propose Android/iOS and desktop applications. Therefore, our IDE will be primarily Delphi, and can deploy testing applications via Windows development routine. We will use Mail helper, a free library processing in Delphi. Additionally, we predict to use Microsoft SQL Database.
 ## Overview
@@ -84,12 +84,28 @@ The project will be active after taking the copyright and putting it in the mark
 
 * If two or more people are registered as joint proprietors and all of them are deceased, then the Application by legal personal representative (APR) form must be used. The applicant(s) must be the executor(s) or administrator(s) of the last deceased joint proprietor.
 ## Subsystem decomposition
+We divided our project subsystem into two packages, user interface and administrator interface. User interface's purpose is make the user reach the recipes easily. Administrator interface's purpose is to apply necessary changes that user shouldn't reach.
 ## Hardware/software mapping
-## Persistent data management
+For implement our project, we are using Delphi as a language. For now, users can utilize the progrom on computer.
 ## Access control and security
-## Global software control
+While registering, user is secured by verification code. First, user enters the necessary information. If there is no problem, the application sends user email a code for verification. Finally user enters it and registers. 
 ## Boundary conditions
-# Subsystem services
+
+**Sign Up**
+* User registers a system. In the meantime, two step verification is used.
+
+**Log In**
+* User logs in to the application.
+
+**Guest**
+* User can only searches and displays recipes.
+
+**Main Page**
+* Shows Log In and Sign Up. Just for displaying recipes, it includes Guest.
+
+**Recipes**
+In here, user select the meal and gets the recipe that is avaible.
+
 # Glossary
 * abstraction - The classification of phenomena into concepts. See also modeling.
 * access control list - A representation of the access control matrix in which legitimate rights are
