@@ -1,5 +1,14 @@
 Welcome to the MasterFridge wiki!
 
+## Project Information
+
+This is the application that helps user to get recipes according to contents of the user's fridge.
+
+## Team Members
+
+* Yasin Gökçe ŞAHİN
+* Eyüp Can TURGUT
+
 ## Contents of MasterFridge
 * [Requirements](https://github.com/yasingokce/MasterFridge/wiki/Iteration-1:-Requirements)
 * [Design](https://github.com/yasingokce/MasterFridge/wiki/Iteration-2:-Design)
