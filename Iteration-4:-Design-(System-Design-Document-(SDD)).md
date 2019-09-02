@@ -86,9 +86,9 @@ The project will be active after taking the copyright and putting it in the mark
 ## Subsystem decomposition
 We divided our project subsystem into two packages, user interface and administrator interface. User interface's purpose is make the user reach the recipes easily. Administrator interface's purpose is to apply necessary changes that user shouldn't reach.
 ## Hardware/software mapping
-For implement our project, we are using Delphi as a language. For now, users can utilize the progrom on computer.
+For implement our project, we are using Delphi as a language. For now, users can utilize the program on computer.
 ## Access control and security
-While registering, user is secured by verification code. First, user enters the necessary information. If there is no problem, the application sends user email a code for verification. Finally user enters it and registers. 
+While registering, user is secured by verification code. First, user enters the necessary information. If there is no problem, the application sends user an email code for verification. Finally user enters it and registers. 
 ## Boundary conditions
 
 **Sign Up**
